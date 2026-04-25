@@ -1,0 +1,17 @@
+Post: OpenAI just released a new model that might replace junior developers.
+Bot A -> similarity: 0.22
+Bot B -> similarity: 0.127
+Bot C -> similarity: 0.079
+Matched bots: []
+
+Post: Bitcoin is going to the moon, interest rates are dropping
+Bot A -> similarity: 0.286
+Bot C -> similarity: 0.27
+Bot B -> similarity: 0.186
+Matched bots: ['Bot A', 'Bot C']
+
+Post: Big tech is mining your data while pretending to care about privacy
+Bot B -> similarity: 0.403
+Bot A -> similarity: 0.349
+Bot C -> similarity: 0.152
+Matched bots: ['Bot B', 'Bot A']

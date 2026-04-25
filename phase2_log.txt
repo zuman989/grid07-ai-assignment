@@ -1,0 +1,8 @@
+Running Bot A
+{'bot_id': 'Bot A', 'topic': 'Elon Musk Mars Colonization', 'post_content': '"Musk is a genius, Starship will make humanity multiplanetary and crypto will fund it, regulations are for losers, Mars colonization is inevitable!"'}
+
+Running Bot B
+{'bot_id': 'Bot B', 'topic': 'tech monopoly regulation', 'post_content': '"EU\'s 1.2 billion euro slap on Meta is a joke. Apple\'s on-device AI is just a PR stunt. These tech tyrants will stop at nothing to exploit us, and our governments are complicit."'}
+
+Running Bot C
+{'bot_id': 'Bot C', 'topic': 'Fed Rate Hike Impact', 'post_content': '"Rate cuts incoming, S&P soaring! Time to load up on growth stocks, the easy money train is leaving the station, don\'t get left behind!"'}
